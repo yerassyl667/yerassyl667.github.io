@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Yerassyl Kulseitov — robotics and mechatronics engineering portfolio." name="description"/><title>Yerassyl Kulseitov | Engineering Portfolio</title><style>
+:root{--bg:#f5f7fa;--paper:#fff;--ink:#1b293d;--muted:#65758a;--line:#dfe6ee;--accent:#166a78;--accent2:#e7f3f4;--nav:#102336;--shadow:0 6px 24px #233b5110}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #55a9b5;outline-offset:3px}.top{background:var(--nav);color:white;position:sticky;top:0;z-index:10}.top-inner{max-width:1260px;margin:auto;padding:0 28px;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{color:white;font-weight:720;letter-spacing:-.3px;white-space:nowrap}.nav{display:flex;gap:5px;flex-wrap:wrap}.nav a{color:#c4d1dd;padding:9px 14px;border-radius:7px;font-size:14px}.nav a:hover,.nav a[aria-current=page]{color:white;background:#ffffff18;text-decoration:none}.layout{max-width:1260px;margin:auto;display:grid;grid-template-columns:260px minmax(0,1fr);gap:30px;padding:35px 28px 54px}.sidebar{align-self:start;position:sticky;top:99px}.profile,.panel,.card,.hero,.stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}.profile{padding:25px}.avatar{width:104px;height:104px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#12394e,#267b88);color:white;font-size:34px;font-weight:700;letter-spacing:1px;overflow:hidden}.avatar img{width:100%;height:100%;object-fit:cover;object-position:center 35%}.profile h2{font-size:21px;line-height:1.25;margin:18px 0 5px}.profile p{margin:0 0 13px;color:var(--muted)}.profile hr{border:0;border-top:1px solid var(--line);margin:20px 0}.tiny,.eyebrow{font-size:11px;font-weight:750;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent)}.profile strong{display:block;font-size:14px;margin-top:4px}.side-link{display:block;margin-top:16px;font-weight:650}.hero{padding:34px 36px;background:linear-gradient(120deg,#fff 55%,#e8f3f5)}h1,h2,h3{line-height:1.22;letter-spacing:-.6px}h1{font-size:clamp(30px,4vw,48px);margin:10px 0 15px}h2{font-size:24px;margin:0 0 16px}h3{font-size:19px;margin:0 0 8px}.hero p{max-width:680px;margin:10px 0;color:#42546a}.lead{font-size:18px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--accent);border-radius:8px;padding:10px 17px;font-weight:650;font-size:14px;background:var(--accent);color:#fff}.btn:hover{text-decoration:none;filter:brightness(.95)}.btn.secondary{background:white;color:var(--accent)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 32px}.stat{padding:17px 19px}.stat b{font-size:23px;display:block;line-height:1.2;color:var(--accent)}.stat span{font-size:12px;color:var(--muted)}.section{margin:30px 0}.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{overflow:hidden;display:flex;flex-direction:column}.card-body{padding:20px;flex:1;display:flex;flex-direction:column}.card h3 a{color:var(--ink)}.card p{margin:8px 0 14px;color:var(--muted);font-size:14px}.card .more{font-weight:680;margin-top:auto;padding-top:14px}.meta{font-size:12px;color:var(--muted);font-weight:550}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.tag{background:#edf3f7;border:1px solid #e1e9ef;border-radius:6px;padding:3px 8px;color:#42576a;font-size:12px;font-weight:550}.cover{height:158px;background:#142d40;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:17px 19px;color:#e4f4fa;overflow:hidden}.cover:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:22px 22px;pointer-events:none}.cover .cover-type,.cover .mini-flow,.cover .cover-note{position:relative}.cover-type{font-size:10px;letter-spacing:1.5px;color:#8bc9d3;font-weight:700}.mini-flow{display:flex;align-items:center;justify-content:center;gap:5px}.mini-flow span{border:1px solid #6fb3c0aa;background:#23465b;border-radius:5px;padding:7px 6px;text-align:center;font-size:11px;line-height:1.3;flex:1;max-width:112px}.mini-flow i{font-style:normal;color:#88bec8}.cover-note{font-size:10px;color:#b1c8d6}.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#132e40}.panel{padding:25px 28px;margin:17px 0}.panel p:last-child{margin-bottom:0}.toolkit{display:flex;flex-wrap:wrap;gap:9px}.toolkit span{padding:7px 12px;background:#f2f6f9;border:1px solid var(--line);border-radius:7px;font-weight:620;font-size:13px}.page-title{margin:5px 0 24px}.page-title h1{font-size:36px}.page-title p{color:var(--muted);margin:0}.group{margin:28px 0}.group h2{font-size:21px}.filterbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filter{background:white;border:1px solid var(--line);padding:7px 12px;border-radius:7px;color:var(--muted);font-size:13px}.filter[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}.back{display:inline-block;margin:0 0 12px;font-weight:650;font-size:14px}.flow-large{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:22px 0 8px}.flow-large span{flex:1;min-width:100px;text-align:center;border:1px solid #b9d6dc;background:var(--accent2);border-radius:8px;padding:15px 8px;color:#1b5865;font-size:13px;font-weight:650}.flow-large i{font-style:normal;color:var(--accent)}.caption{font-size:12px;color:var(--muted)}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.gallery figure{margin:0}.placeholder{aspect-ratio:4/3;background:#f0f4f7;border:1px dashed #c6d4df;border-radius:7px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:12px;padding:10px;overflow:hidden}.placeholder img{width:100%;height:100%;object-fit:contain}.gallery figcaption{font-size:12px;color:var(--muted);margin-top:6px}.skill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.skill-grid .panel{margin:0}.skill-grid p{color:var(--muted)}ul{padding-left:21px}li{margin:5px 0}.foot{border-top:1px solid var(--line);padding:20px 28px;color:var(--muted);text-align:center;font-size:12px}.notice{font-size:13px;color:var(--muted);border-left:3px solid #b4d3d8;padding-left:12px}.cv-line{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap}.cv-line h3{margin-bottom:0}.skip{position:absolute;left:-1000px}.skip:focus{left:10px;top:10px;background:white;padding:10px;z-index:100}[hidden]{display:none!important}@media(max-width:850px){.layout{grid-template-columns:1fr;padding:22px 17px;gap:20px}.sidebar{position:static}.profile{display:grid;grid-template-columns:70px 1fr;gap:0 16px;padding:18px}.avatar{width:70px;height:70px;font-size:24px;grid-row:span 2}.profile h2{margin:4px 0}.profile .profile-extra{grid-column:1/-1;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.profile hr{display:none}.profile .side-link{margin-top:0}.profile p{margin-bottom:6px}.top-inner{padding:12px 17px;flex-wrap:wrap;gap:8px}.nav a{padding:6px 9px}.top{position:static}.hero{padding:26px}.stat{padding:13px}.panel{padding:20px}}@media(max-width:540px){.grid,.skill-grid{grid-template-columns:1fr}.stats{gap:7px}.stat b{font-size:19px}.stat span{font-size:11px}.gallery{grid-template-columns:1fr 1fr}.flow-large{gap:5px}.flow-large span{min-width:72px;font-size:11px;padding:10px 5px}.mini-flow span{font-size:10px}.page-title h1{font-size:30px}}@media print{.top,.sidebar,.foot,.actions,.back,.skip{display:none!important}.layout{display:block;padding:0;max-width:none}.panel,.card,.hero{box-shadow:none;break-inside:avoid}body{background:white;color:black}.page-title h1{font-size:30px}a{color:black}}
+
+.cover.has-image{background:#f0f1f2;padding:0;height:auto;aspect-ratio:16/9}.cover.has-image img{object-fit:contain;background:#f0f1f2}.cover.has-image .cover-type,.cover.has-image .mini-flow,.cover.has-image .cover-note{visibility:hidden}
+
+.placeholder.has-image{border:1px solid var(--line);padding:0;background:#f0f1f2}.placeholder.has-image a{display:block;width:100%;height:100%;min-height:0;overflow:hidden}.placeholder.has-image img{display:block;width:100%;height:100%;object-fit:contain}.cam-gallery{grid-template-columns:1fr}.cam-gallery .placeholder{aspect-ratio:1434/1056}.cover.has-image{position:relative;overflow:hidden}.cover.has-image img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:contain}.gallery a:focus-visible{outline-offset:-3px}
+
+.ml-table-wrap{overflow-x:auto}.ml-table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap;margin:14px 0}.ml-table th,.ml-table td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right}.ml-table th:first-child{text-align:left}.ml-table thead{background:#edf3f7}.ml-table tbody tr:first-child{background:#e7f3f4}.ml-figure{margin:18px 0}.ml-figure img{display:block;width:100%;max-height:420px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px}.ml-figure figcaption{font-size:12px;color:var(--muted);margin-top:6px}.ml-plots{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:650px){.ml-plots{grid-template-columns:1fr}}
+.evidence-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.evidence-gallery .placeholder{aspect-ratio:4/3;background:#f4f5f7}.source-code{max-height:520px;overflow:auto;padding:16px;background:#102336;color:#e6edf5;border-radius:8px;font:13px/1.5 ui-monospace,Consolas,monospace;white-space:pre;tab-size:4}details>summary{cursor:pointer;color:var(--accent);font-weight:600;margin:12px 0}@media(max-width:640px){.evidence-gallery{grid-template-columns:1fr}}
+</style></head><body><a class="skip" href="#main-content">Skip to content</a><header class="top"><div class="top-inner"><a class="brand" href="#home">Yerassyl Kulseitov / Portfolio</a><nav aria-label="Main navigation" class="nav"><a href="#home">Home</a><a href="#cv">CV</a><a href="#portfolio">Portfolio</a><a href="#skills">Skills</a><a href="#experience">Experience</a></nav></div></header><div class="layout"><aside class="sidebar"><div class="profile"><div class="avatar"><img alt="Yerassyl Kulseitov" height="104" src="assets/profile.webp" width="104"/></div><div><h2>Yerassyl Kulseitov</h2><p>Robotics &amp; Mechatronics Student</p><p>Almaty, Kazakhstan</p></div><hr/><div class="profile-extra"><div><div class="tiny">Education</div><strong>Kazakh-British Technical University</strong><p>2024–2028 · Bachelor's degree</p><p><strong>GPA: 3.12 / 4.00</strong></p></div><a class="side-link" href="#cv">View curriculum vitae →</a></div></div></aside><main id="main-content"><section data-page="home" data-title="Home"><div class="hero"><div class="eyebrow">KBTU / Robotics &amp; Mechatronics</div><h1>Hi, I’m Yerassyl.</h1><p class="lead">Robotics and Mechatronics student interested in autonomous mobile robots, industrial robotics and control systems.</p><p>I work at the intersection of software, embedded electronics and robotic systems. My academic projects include ROS 2 navigation, sensor integration, computer vision, simulation and control engineering.</p><div class="actions"><a class="btn" href="#portfolio">Explore my projects →</a><a class="btn secondary" href="#cv">View CV</a></div></div><div class="stats"><div class="stat"><b>10</b><span>Projects &amp; coursework</span></div><div class="stat"><b>3rd year</b><span>Undergraduate study</span></div><div class="stat"><b>3.12</b><span>GPA / 4.00</span></div></div><div class="section"><div class="section-heading"><h2>Selected projects</h2><a href="#portfolio">All projects →</a></div><div class="grid"><article class="card"><div class="cover has-image"><img alt="RViz map and planned path" decoding="async" loading="lazy" src="assets/rover-1.jpg"/></div><div class="card-body"><div class="meta">2026 – Present · Team project · In development</div><h3><a href="#rover">Autonomous UGV Rover: SLAM Mapping &amp; Precision Optical Docking</a></h3><p>An indoor mobile robot designed to map its environment, return to a pre-docking area and align with a charging station.</p><div class="tags"><span class="tag">ROS 2 Humble</span><span class="tag">Raspberry Pi 5</span><span class="tag">Docker</span><span class="tag">Python</span><span class="tag">RViz</span><span class="tag">LiDAR</span><span class="tag">Nav2</span><span class="tag">ESP32</span><span class="tag">IR / ToF</span></div><a class="more" href="#rover">View project →</a></div></article><article class="card"><div class="cover has-image"><img alt="Robot prototype" decoding="async" loading="lazy" src="assets/sweeper-1.jpg"/></div><div class="card-body"><div class="meta">Spring semester 2025–2026 · Team project</div><h3><a href="#sweeper">Autonomous Robot Sweeper</a></h3><p>A low-cost mobile cleaning robot with ultrasonic obstacle sensing and rotating brushes.</p><div class="tags"><span class="tag">ESP32</span><span class="tag">C++</span><span class="tag">PlatformIO</span><span class="tag">HC-SR04</span><span class="tag">ZK-5AD</span><span class="tag">DC gear motors</span><span class="tag">Servo motor</span></div><a class="more" href="#sweeper">View project →</a></div></article><article class="card"><div class="cover has-image"><img alt="Front view of the floor-mopping robot prototype" decoding="async" loading="lazy" src="assets/mopping-1.jpg"/></div><div class="card-body"><div class="meta">Team project · GALM</div><h3><a href="#mopping">Autonomous Floor-Mopping Robot</a></h3><p>A compact, low-cost autonomous platform for floor mopping and systematic indoor navigation.</p><div class="tags"><span class="tag">ESP32</span><span class="tag">C++</span><span class="tag">Ultrasonic sensing</span><span class="tag">Motor drivers</span><span class="tag">Servo motor</span><span class="tag">Autodesk Fusion 360</span></div><a class="more" href="#mopping">View project →</a></div></article><article class="card"><div class="cover has-image"><img alt="UGV and docking station assembly in Autodesk Fusion 360" decoding="async" loading="lazy" src="assets/cad-1.jpg"/></div><div class="card-body"><div class="meta">2026 – Present · In development</div><h3><a href="#cad">UGV CAD Modeling and Docking Mechanism Design</a></h3><p>3D CAD modeling of the rover and its docking station, with an emphasis on mechanical integration and alignment.</p><div class="tags"><span class="tag">Autodesk Fusion 360</span></div><a class="more" href="#cad">View project →</a></div></article></div></div><div class="section panel"><h2>Technical toolkit</h2><div class="toolkit"><span>Python</span><span>C/C++</span><span>ROS 2</span><span>Docker</span><span>Raspberry Pi</span><span>ESP32</span><span>Ubuntu</span><span>RViz</span><span>Gazebo</span><span>OpenCV</span><span>MATLAB</span><span>Fusion 360</span><span>scikit-learn</span></div><p><a href="#skills">Explore technical skills →</a></p></div><div class="section panel"><h2>Education</h2><h3>Kazakh-British Technical University</h3><p>Bachelor's degree in Robotics and Mechatronics · 2024–2028</p><a href="#experience">Education &amp; project experience →</a></div></section><section data-page="portfolio" data-title="Portfolio" hidden=""><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Portfolio</h1><p>Engineering projects, simulations and technical coursework.</p></header><div class="filterbar"><button aria-pressed="true" class="filter" data-filter="all">All projects</button><button aria-pressed="false" class="filter" data-filter="Robotics &amp; Embedded Systems">Robotics &amp; Embedded Systems</button><button aria-pressed="false" class="filter" data-filter="Simulation &amp; Computer Vision">Simulation &amp; Computer Vision</button><button aria-pressed="false" class="filter" data-filter="Control &amp; Data Analysis">Control &amp; Data Analysis</button><button aria-pressed="false" class="filter" data-filter="CAD &amp; Manufacturing">CAD &amp; Manufacturing</button></div><section class="group" data-category="Robotics &amp; Embedded Systems"><h2>Robotics &amp; Embedded Systems</h2><div class="grid"><article class="card"><div class="cover has-image"><img alt="RViz map and planned path" decoding="async" loading="lazy" src="assets/rover-1.jpg"/></div><div class="card-body"><div class="meta">2026 – Present · Team project · In development</div><h3><a href="#rover">Autonomous UGV Rover: SLAM Mapping &amp; Precision Optical Docking</a></h3><p>An indoor mobile robot designed to map its environment, return to a pre-docking area and align with a charging station.</p><div class="tags"><span class="tag">ROS 2 Humble</span><span class="tag">Raspberry Pi 5</span><span class="tag">Docker</span><span class="tag">Python</span><span class="tag">RViz</span><span class="tag">LiDAR</span><span class="tag">Nav2</span><span class="tag">ESP32</span><span class="tag">IR / ToF</span></div><a class="more" href="#rover">View project →</a></div></article><article class="card"><div class="cover has-image"><img alt="Robot prototype" decoding="async" loading="lazy" src="assets/sweeper-1.jpg"/></div><div class="card-body"><div class="meta">Spring semester 2025–2026 · Team project</div><h3><a href="#sweeper">Autonomous Robot Sweeper</a></h3><p>A low-cost mobile cleaning robot with ultrasonic obstacle sensing and rotating brushes.</p><div class="tags"><span class="tag">ESP32</span><span class="tag">C++</span><span class="tag">PlatformIO</span><span class="tag">HC-SR04</span><span class="tag">ZK-5AD</span><span class="tag">DC gear motors</span><span class="tag">Servo motor</span></div><a class="more" href="#sweeper">View project →</a></div></article><article class="card"><div class="cover has-image"><img alt="Front view of the floor-mopping robot prototype" decoding="async" loading="lazy" src="assets/mopping-1.jpg"/></div><div class="card-body"><div class="meta">Team project · GALM</div><h3><a href="#mopping">Autonomous Floor-Mopping Robot</a></h3><p>A compact, low-cost autonomous platform for floor mopping and systematic indoor navigation.</p><div class="tags"><span class="tag">ESP32</span><span class="tag">C++</span><span class="tag">Ultrasonic sensing</span><span class="tag">Motor drivers</span><span class="tag">Servo motor</span><span class="tag">Autodesk Fusion 360</span></div><a class="more" href="#mopping">View project →</a></div></article><article class="card"><div class="cover has-image"><img alt="UGV and docking station assembly in Autodesk Fusion 360" decoding="async" loading="lazy" src="assets/cad-1.jpg"/></div><div class="card-body"><div class="meta">2026 – Present · In development</div><h3><a href="#cad">UGV CAD Modeling and Docking Mechanism Design</a></h3><p>3D CAD modeling of the rover and its docking station, with an emphasis on mechanical integration and alignment.</p><div class="tags"><span class="tag">Autodesk Fusion 360</span></div><a class="more" href="#cad">View project →</a></div></article><article class="card"><div class="cover" data-alt="Webcam output" data-optional-image="assets/gesture-1.jpg"><span class="cover-type">PROJECT 03 / SYSTEM OVERVIEW</span><div class="mini-flow"><span>Webcam</span><i aria-hidden="true">→</i><span>ROS 2 image topic</span><i aria-hidden="true">→</i><span>Gesture logic</span><i aria-hidden="true">→</i><span>ESP32 / motor</span></div><span class="cover-note">Conceptual diagram · not a project photograph</span></div><div class="card-body"><div class="meta">Demonstrated · Academic project · 2026</div><h3><a href="#gesture">Vision-Based Gesture Control</a></h3><p>A webcam-based control prototype that translates hand gestures into robot commands.</p><div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">ROS 2</span><span class="tag">cv_bridge</span><span class="tag">ESP32</span></div><a class="more" href="#gesture">View project →</a></div></article></div></section><section class="group" data-category="Simulation &amp; Computer Vision"><h2>Simulation &amp; Computer Vision</h2><div class="grid"><article class="card"><div class="cover has-image"><img alt="Object detection: green 3D bounding boxes in RViz" decoding="async" loading="lazy" src="assets/lidar-1.webp"/></div><div class="card-body"><div class="meta">Demonstrated · Academic project · 2026</div><h3><a href="#lidar">3D LiDAR Object Detection</a></h3><p>A simulated mobile robot equipped with a 3D LiDAR, used to visualize objects and point-cloud measurements.</p><div class="tags"><span class="tag">ROS 2 Humble</span><span class="tag">Gazebo Classic</span><span class="tag">RViz</span><span class="tag">PCL</span><span class="tag">Velodyne</span></div><a class="more" href="#lidar">View project →</a></div></article><article class="card"><div class="cover has-image"><img alt="Face detection — Haar cascade bounding box" decoding="async" loading="lazy" src="assets/opencv-1.webp"/></div><div class="card-body"><div class="meta">Academic project · 2026</div><h3><a href="#opencv">Real-Time Computer Vision Filters</a></h3><p>A webcam application with image processing modes, face detection and interactive visual overlays.</p><div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">NumPy</span><span class="tag">Haar cascades</span></div><a class="more" href="#opencv">View project →</a></div></article></div></section><section class="group" data-category="Control &amp; Data Analysis"><h2>Control &amp; Data Analysis</h2><div class="grid"><article class="card"><div class="cover has-image"><img alt="Assignment 2 · Q3 — comparison of P, PI, PD and PID step responses" decoding="async" loading="lazy" src="assets/control-1.png"/></div><div class="card-body"><div class="meta">Academic coursework · 2026</div><h3><a href="#control">Control System Analysis in MATLAB</a></h3><p>Analysis of dynamic systems and controller design using mathematical models and MATLAB.</p><div class="tags"><span class="tag">MATLAB</span><span class="tag">Control System Toolbox</span><span class="tag">Root locus</span><span class="tag">PID</span></div><a class="more" href="#control">View project →</a></div></article><article class="card"><div class="cover has-image" data-alt="Exploratory analysis" data-optional-image="assets/ml-1.jpg"><span class="cover-type">PROJECT 07 / SYSTEM OVERVIEW</span><div class="mini-flow"><span>Dataset</span><i aria-hidden="true">→</i><span>Preprocessing</span><i aria-hidden="true">→</i><span>Regression</span><i aria-hidden="true">→</i><span>Evaluation</span></div><span class="cover-note">Conceptual diagram · not a project photograph</span><img alt="Model comparison results" src="assets/model-comparison.png"/></div><div class="card-body"><div class="meta">Team coursework · 2026</div><h3><a href="#ml">Student Performance Prediction</a></h3><p>Team 57 · Regression modelling of final grades using 649 student records. Linear Regression achieved a test R² of 0.862.</p><div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">scikit-learn</span><span class="tag">Jupyter</span></div><a class="more" href="#ml">View project →</a></div></article></div></section><section class="group" data-category="CAD &amp; Manufacturing"><h2>CAD &amp; Manufacturing</h2><div class="grid"><article class="card"><div class="cover has-image"><img alt="Fusion 360 Manufacture toolpaths" loading="lazy" src="assets/cam-1.jpg"/></div><div class="card-body"><div class="meta">Academic project</div><h3><a href="#cam">Computer-Aided Manufacturing (CAM)</a></h3><p>Manufacturing setup and machining toolpath preparation in Fusion 360.</p><div class="tags"><span class="tag">Autodesk Fusion 360 Manufacture</span></div><a class="more" href="#cam">View project →</a></div></article></div></section></section><section data-page="cv" data-title="Curriculum Vitae" hidden=""><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Curriculum Vitae</h1><p>Robotics and Mechatronics · Almaty, Kazakhstan</p></header><div class="actions"><button class="btn" onclick="window.print()">Print / Save as PDF</button></div><div class="panel"><h2>Education</h2><div class="cv-line"><h3>Kazakh-British Technical University</h3><span class="meta">2024–2028</span></div><p>Bachelor's degree in Robotics and Mechatronics</p><p><strong>GPA: 3.12 / 4.00</strong></p><h3>Relevant coursework</h3><p>Linear control systems, microcontrollers, sensors and actuators, CAD/CAM, robotics, machine learning, mathematics and probability.</p></div><div class="panel"><h2>Professional experience</h2><h3>Gylym Fab Lab &amp; ProRobot</h3><p class="meta">Robotics &amp; 3D Modeling Instructor / Project Mentor</p><ul><li>Taught children 3D modeling and robotics through hands-on learning activities.</li><li>Prepared students for robotics competitions and supported their technical development.</li><li>Mentored students and assisted with the development and implementation of their projects.</li></ul></div><div class="panel"><h2>Selected engineering projects</h2><h3><a href="#rover">Autonomous UGV Rover: SLAM Mapping &amp; Precision Optical Docking</a></h3><div class="meta">2026 – Present · Team project · In development</div><p>An indoor mobile robot designed to map its environment, return to a pre-docking area and align with a charging station.</p><h3><a href="#sweeper">Autonomous Robot Sweeper</a></h3><div class="meta">Spring semester 2025–2026 · Team project</div><p>A low-cost mobile cleaning robot with ultrasonic obstacle sensing and rotating brushes.</p><h3><a href="#mopping">Autonomous Floor-Mopping Robot</a></h3><div class="meta">Team project · GALM</div><p>ESP32-based floor-mopping platform with ultrasonic ranging, motor control and alternating row traversal.</p><h3><a href="#cad">UGV CAD Modeling and Docking Mechanism Design</a></h3><div class="meta">2026 – Present · In development</div><p>Rover and docking station assembly design using Autodesk Fusion 360.</p><h3><a href="#gesture">Vision-Based Gesture Control</a></h3><div class="meta">Demonstrated · Academic project · 2026</div><p>A webcam-based control prototype that translates hand gestures into robot commands.</p><h3><a href="#lidar">3D LiDAR Object Detection</a></h3><div class="meta">Demonstrated · Academic project · 2026</div><p>A simulated mobile robot equipped with a 3D LiDAR, used to visualize objects and point-cloud measurements.</p><h3><a href="#cam">Computer-Aided Manufacturing (CAM)</a></h3><div class="meta">Academic project</div><p>Manufacturing setup and machining toolpath preparation in Autodesk Fusion 360.</p></div><div class="panel"><h2>Technical skills</h2><div class="toolkit"><span>Python</span><span>C/C++</span><span>ROS 2</span><span>Docker</span><span>Raspberry Pi</span><span>ESP32</span><span>Ubuntu</span><span>RViz</span><span>Gazebo</span><span>OpenCV</span><span>MATLAB</span><span>Fusion 360</span><span>scikit-learn</span></div></div><div class="panel"><h2>Interests</h2><p>Industrial robotics, autonomous navigation, embedded systems and control engineering.</p></div></section><section data-page="skills" data-title="Skills" hidden=""><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Skills &amp; Technical Competencies</h1><p>Tools and engineering concepts practiced through academic projects.</p></header><div class="panel"><div class="toolkit"><span>Python</span><span>C/C++</span><span>ROS 2</span><span>Docker</span><span>Raspberry Pi</span><span>ESP32</span><span>Ubuntu</span><span>RViz</span><span>Gazebo</span><span>OpenCV</span><span>MATLAB</span><span>Fusion 360</span><span>scikit-learn</span></div></div><div class="skill-grid"><article class="panel"><h3>Robotics &amp; navigation</h3><p>ROS 2, Nav2, Cartographer, Gmapping, AMCL, RViz</p><div class="tiny">Project evidence</div><div><a href="#rover">Autonomous UGV Rover: SLAM Mapping &amp; Precision Optical Docking →</a></div><div><a href="#lidar">3D LiDAR Object Detection →</a></div></article><article class="panel"><h3>Embedded systems</h3><p>ESP32, Raspberry Pi, serial communication, sensors and motor control</p><div class="tiny">Project evidence</div><div><a href="#rover">Autonomous UGV Rover: SLAM Mapping &amp; Precision Optical Docking →</a></div><div><a href="#sweeper">Autonomous Robot Sweeper →</a></div><div><a href="#gesture">Vision-Based Gesture Control →</a></div></article><article class="panel"><h3>Programming &amp; computer vision</h3><p>Python, C/C++, OpenCV, NumPy, ROS 2 message interfaces</p><div class="tiny">Project evidence</div><div><a href="#gesture">Vision-Based Gesture Control →</a></div><div><a href="#opencv">Real-Time Computer Vision Filters →</a></div></article><article class="panel"><h3>Simulation &amp; development tools</h3><p>Gazebo, Docker, Ubuntu, ROS 2 workspaces and dependency management</p><div class="tiny">Project evidence</div><div><a href="#rover">Autonomous UGV Rover: SLAM Mapping &amp; Precision Optical Docking →</a></div><div><a href="#lidar">3D LiDAR Object Detection →</a></div></article><article class="panel"><h3>Control engineering</h3><p>MATLAB, transfer functions, root locus, PID and compensators</p><div class="tiny">Project evidence</div><div><a href="#control">Control System Analysis in MATLAB →</a></div></article><article class="panel"><h3>Data analysis &amp; CAD/CAM coursework</h3><p>Jupyter, pandas, scikit-learn and Fusion 360 coursework</p><div class="tiny">Project evidence</div><div><a href="#ml">Student Performance Prediction →</a></div><div><a href="#cad">UGV CAD Modeling and Docking Mechanism Design →</a><br/><a href="#cam">Computer-Aided Manufacturing (CAM) →</a></div></article></div></section><section data-page="experience" data-title="Experience" hidden=""><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Education &amp; Experience</h1><p>Professional, academic and team engineering experience.</p></header><div class="panel"><h2>Gylym Fab Lab &amp; ProRobot</h2><p class="meta">Robotics &amp; 3D Modeling Instructor / Project Mentor</p><ul><li>Taught children 3D modeling and robotics through hands-on learning activities.</li><li>Prepared students for robotics competitions and supported their technical development.</li><li>Mentored students and assisted with the development and implementation of their projects.</li></ul></div><div class="panel"><div class="cv-line"><h2>Kazakh-British Technical University</h2><span class="meta">2024–2028</span></div><p>Bachelor's degree in Robotics and Mechatronics.</p><p><strong>GPA: 3.12 / 4.00</strong></p></div><div class="panel"><div class="cv-line"><h3>Galm Team — Rover development subgroup</h3><span class="meta">2026 · In development</span></div><p>ROS 2 environment setup, mobile robot navigation, LiDAR integration, and development of the docking workflow.</p><a href="#rover">View project →</a></div><div class="panel"><h3>Academic engineering projects</h3><p>Team mobile robotics, ROS 2 simulation, embedded prototypes, computer vision and control system analysis.</p><a href="#portfolio">View project portfolio →</a></div></section><section data-nav="portfolio" data-page="rover" data-title="Autonomous UGV Rover: SLAM Mapping &amp; Precision Optical Docking" hidden=""><a class="back" href="#portfolio">← Back to portfolio</a><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Autonomous UGV Rover: SLAM Mapping &amp; Precision Optical Docking</h1><p>SLAM, autonomous navigation &amp; precision docking</p></header><div class="meta">2026 – Present · Team project · In development</div><div class="tags"><span class="tag">ROS 2 Humble</span><span class="tag">Raspberry Pi 5</span><span class="tag">Docker</span><span class="tag">Python</span><span class="tag">RViz</span><span class="tag">LiDAR</span><span class="tag">Nav2</span><span class="tag">ESP32</span><span class="tag">IR / ToF</span></div><div class="panel"><h2>Project overview</h2><p>The project uses a six-wheel mobile platform with Raspberry Pi 5 and a 2D LD19 LiDAR. ROS 2 Humble runs in a Docker environment. The navigation layer uses a saved occupancy map, AMCL localization and Nav2, while the docking layer is being developed using an infrared beacon and Time-of-Flight sensors.</p></div><div class="panel"><h2>Skills gained and engineering contribution</h2><ul><li>Configured the Raspberry Pi and Docker-based ROS 2 environment, including device access and persistent workspaces.</li><li>Worked on LiDAR mapping using Gmapping and Cartographer, localization with AMCL, and return-to-pre-dock navigation with Nav2.</li><li>Developed and tested Python nodes for pre-docking navigation and ESP32-based infrared signal integration.</li><li>Investigated a hybrid IR and ToF docking approach and troubleshot navigation and sensor integration.</li></ul></div><div class="panel"><h2>Gallery</h2><div class="gallery"><figure><div class="placeholder has-image"><a aria-label="Open full-size image: RViz navigation view" href="assets/rover-1.jpg" rel="noopener" target="_blank"><img alt="RViz navigation view" decoding="async" loading="lazy" src="assets/rover-1.jpg"/></a></div><figcaption>RViz navigation view</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Raspberry Pi and onboard electronics" href="assets/rover-2.jpg" rel="noopener" target="_blank"><img alt="Raspberry Pi and onboard electronics" decoding="async" loading="lazy" src="assets/rover-2.jpg"/></a></div><figcaption>Raspberry Pi and onboard electronics</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Physical UGV prototype" href="assets/rover-3.jpg" rel="noopener" target="_blank"><img alt="Physical UGV prototype" decoding="async" loading="lazy" src="assets/rover-3.jpg"/></a></div><figcaption>Physical UGV prototype</figcaption></figure></div><p class="caption">Team documentation: <a href="https://listener228.github.io/ShokeyBeksultan.github.io/" rel="noopener" target="_blank">Original project portfolio by Shokey Bexultan</a>. Project photos and diagrams supplied for this portfolio. Reports and other source materials remain external.</p></div><div class="panel"><h2>System architecture and mission</h2><div class="flow-large"><span>LD19 LiDAR</span><i aria-hidden="true">→</i><span>SLAM / AMCL</span><i aria-hidden="true">→</i><span>Nav2</span><i aria-hidden="true">→</i><span>IR + ToF docking</span></div><div class="caption">Simplified conceptual workflow.</div><p>The proposed cycle starts at the home position, maps the environment, returns using Nav2 and switches to close-range optical guidance.</p><div class="gallery"><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Original proposed system architecture" href="assets/rover-4.jpg" rel="noopener" target="_blank"><img alt="Original proposed system architecture" decoding="async" loading="lazy" src="assets/rover-4.jpg"/></a></div><figcaption>Original proposed system architecture</figcaption></figure></div></div><div class="panel"><h2>Results &amp; current status</h2><p>Mapping and localization workflows have been exercised. Navigation and final docking remain under development and require further integration and validation. No final docking accuracy is claimed.</p><div class="meta">Galm Team · Rover development subgroup</div></div><div class="panel"><h2>Reported project characteristics</h2><p><strong>360°</strong> LiDAR field of view · <strong>~1 m</strong> proposed transition distance · <strong>&lt;5 mm</strong> docking error cited in the team presentation. These figures are not independently validated prototype results; the earlier report documented an incomplete implementation.</p><div class="gallery"><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Early optical docking concept from team presentation (proposed method and target accuracy, not validated results)" href="assets/rover-6.jpg" rel="noopener" target="_blank"><img alt="Early optical docking concept from team presentation (proposed method and target accuracy, not validated results)" decoding="async" loading="lazy" src="assets/rover-6.jpg"/></a></div><figcaption>Early optical docking concept from team presentation (proposed method and target accuracy, not validated results)</figcaption></figure></div></div><div class="panel"><h2>Team and responsibilities</h2><p><strong>Galm Team:</strong> Yerassyl Kulseitov, Bexultan Shokey, Madina Turkebay, Daulet Tashtenov.</p><p>Kulseitov and Shokey develop rover hardware, sensing and ROS 2 navigation. The second subgroup focuses on station development and alignment mathematics.</p><p class="caption">Team documentation: <a href="https://listener228.github.io/ShokeyBeksultan.github.io/" rel="noopener" target="_blank">Original project portfolio by Shokey Bexultan</a>. Project photos and diagrams supplied for this portfolio. Reports and other source materials remain external.</p></div></section><section data-nav="portfolio" data-page="sweeper" data-title="Autonomous Robot Sweeper" hidden=""><a class="back" href="#portfolio">← Back to portfolio</a><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Autonomous Robot Sweeper</h1><p>Mobile cleaning robot with ultrasonic sensing</p></header><div class="meta">Spring semester 2025–2026 · Team project</div><div class="tags"><span class="tag">ESP32</span><span class="tag">C++</span><span class="tag">PlatformIO</span><span class="tag">HC-SR04</span><span class="tag">ZK-5AD</span><span class="tag">DC gear motors</span><span class="tag">Servo motor</span></div><div class="panel"><h2>Project overview</h2><p>The team built a mobile cleaning prototype that uses ultrasonic measurements to detect nearby obstacles. A servo-mounted sensor scans alternative directions, while the drive system and rotating brushes support the cleaning task.</p></div><div class="panel"><h2>Skills gained and engineering contribution</h2><ul><li>Participated in the team engineering project.</li><li>Studied ultrasonic distance measurement, motor actuation and the obstacle-avoidance control sequence.</li><li>Worked within a team combining mechanical, electrical and software subsystems.</li></ul></div><div class="panel"><h2>Gallery</h2><div class="gallery"><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Robot prototype with rotating brush" href="assets/sweeper-1.jpg" rel="noopener" target="_blank"><img alt="Robot prototype with rotating brush" decoding="async" loading="lazy" src="assets/sweeper-1.jpg"/></a></div><figcaption>Robot prototype with rotating brush</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Close-up of ultrasonic sensor and brush motor" href="assets/sweeper-2.jpg" rel="noopener" target="_blank"><img alt="Close-up of ultrasonic sensor and brush motor" decoding="async" loading="lazy" src="assets/sweeper-2.jpg"/></a></div><figcaption>Close-up of ultrasonic sensor and brush motor</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Side view of the sweeper chassis and electronics" href="assets/sweeper-3.jpg" rel="noopener" target="_blank"><img alt="Side view of the sweeper chassis and electronics" decoding="async" loading="lazy" src="assets/sweeper-3.jpg"/></a></div><figcaption>Side view of the sweeper chassis and electronics</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Front view of the sweeper and two rotating brushes" href="assets/sweeper-4.jpg" rel="noopener" target="_blank"><img alt="Front view of the sweeper and two rotating brushes" decoding="async" loading="lazy" src="assets/sweeper-4.jpg"/></a></div><figcaption>Front view of the sweeper and two rotating brushes</figcaption></figure></div><p class="caption">Team documentation: <a href="https://listener228.github.io/ShokeyBeksultan.github.io/" rel="noopener" target="_blank">Original project portfolio by Shokey Bexultan</a>. Project photos and diagrams supplied for this portfolio. Reports and other source materials remain external.</p></div><div class="panel"><h2>Hardware and software architecture</h2><div class="flow-large"><span>Ultrasonic sensor</span><i aria-hidden="true">→</i><span>ESP32</span><i aria-hidden="true">→</i><span>Motor driver</span><i aria-hidden="true">→</i><span>Drive + brushes</span></div><div class="caption">Simplified conceptual workflow.</div><p>On detecting an obstacle, the robot stops, backs away and compares distances to either side before turning. PWM drives the geared motors; two handmade brushes perform cleaning.</p><div class="gallery"><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Electrical connections from report" href="assets/sweeper-5.jpg" rel="noopener" target="_blank"><img alt="Electrical connections from report" decoding="async" loading="lazy" src="assets/sweeper-5.jpg"/></a></div><figcaption>Electrical connections from report</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Software architecture from report" href="assets/sweeper-6.jpg" rel="noopener" target="_blank"><img alt="Software architecture from report" decoding="async" loading="lazy" src="assets/sweeper-6.jpg"/></a></div><figcaption>Software architecture from report</figcaption></figure></div></div><div class="panel"><h2>Results &amp; current status</h2><p>A team prototype and technical report were produced. Individual responsibilities and quantitative performance results should be confirmed before publication.</p><div class="meta">Team academic project</div></div><div class="panel"><h2>Demonstration and source code</h2><p><a href="https://listener228.github.io/ShokeyBeksultan.github.io/" rel="noopener" target="_blank">View the team demonstration and code on the original portfolio</a>. Local copies have not been imported.</p></div><div class="panel"><h2>Technical report</h2><p>Team report contributors: Bexultan Shokey, Artyom Glazkov, Yerassyl Kulseitov and Nurymzhan Kaldarov. The documentation describes the electronics, algorithm, pseudocode and sensor constraints. External test data should not be treated as measurements of this robot.</p><p class="caption">Team documentation: <a href="https://listener228.github.io/ShokeyBeksultan.github.io/" rel="noopener" target="_blank">Original project portfolio by Shokey Bexultan</a>. Project photos and diagrams supplied for this portfolio. Reports and other source materials remain external.</p></div></section><section data-nav="portfolio" data-page="cad" data-title="UGV CAD Modeling and Docking Mechanism Design" hidden=""><a class="back" href="#portfolio">← Back to portfolio</a><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>UGV CAD Modeling and Docking Mechanism Design</h1><p>Mechanical design and CAD assembly</p></header><div class="meta">2026 – Present · In development</div><div class="tags"><span class="tag">Autodesk Fusion 360</span></div><div class="panel"><h2>Project overview</h2><p>The project focuses on CAD modeling of an unmanned ground vehicle and its docking station. The Fusion 360 assembly view shows the rover positioned on a base in front of a vertical docking structure.</p><p>The intended workflow includes collection from a conveyor, cargo transport and docking again. CAD and animation support a review of fit and clearance before construction.</p></div><div class="panel"><h2>Skills and design objectives</h2><ul><li>Represent the rover and docking station as a 3D assembly.</li><li>Study the relative geometry of the platform, station and parking area.</li><li>Consider mechanical clearances and alignment for the docking process.</li></ul></div><div class="panel"><h2>Design workflow</h2><div class="flow-large"><span>Rover geometry</span><i aria-hidden="true">→</i><span>Dock station model</span><i aria-hidden="true">→</i><span>Assembly</span><i aria-hidden="true">→</i><span>Fit &amp; alignment review</span></div><p class="caption">Conceptual design workflow.</p></div><div class="panel"><h2>Results &amp; current status</h2><p>The CAD assembly is shown in the original CAD images. The design remains in development; fabrication, dimensional validation and individual contributions are not confirmed.</p></div><div class="panel"><h2>CAD models</h2><p>Team reference models for evaluating fit and movement.</p><div class="gallery"><figure><div class="placeholder has-image"><a aria-label="Open full-size image: UGV CAD model" href="assets/cad-2.jpg" rel="noopener" target="_blank"><img alt="UGV CAD model" decoding="async" loading="lazy" src="assets/cad-2.jpg"/></a></div><figcaption>UGV CAD model</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Docking station CAD model" href="assets/cad-3.jpg" rel="noopener" target="_blank"><img alt="Docking station CAD model" decoding="async" loading="lazy" src="assets/cad-3.jpg"/></a></div><figcaption>Docking station CAD model</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Rover and docking station assembly" href="assets/cad-1.jpg" rel="noopener" target="_blank"><img alt="Rover and docking station assembly" decoding="async" loading="lazy" src="assets/cad-1.jpg"/></a></div><figcaption>Rover and docking station assembly</figcaption></figure></div><p class="caption">Team documentation: <a href="https://listener228.github.io/ShokeyBeksultan.github.io/" rel="noopener" target="_blank">Original project portfolio by Shokey Bexultan</a>. Project photos and diagrams supplied for this portfolio. Reports and other source materials remain external.</p></div></section><section data-nav="portfolio" data-page="gesture" data-title="Vision-Based Gesture Control" hidden=""><a class="back" href="#portfolio">← Back to portfolio</a><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Vision-Based Gesture Control</h1><p>Webcam-to-robot communication with ROS 2</p></header><div class="meta">Demonstrated · Academic project · 2026</div><div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">ROS 2</span><span class="tag">cv_bridge</span><span class="tag">ESP32</span></div><div class="panel"><h2>Project overview</h2><p>A ROS 2 camera publisher captures webcam frames using OpenCV and publishes sensor_msgs/Image via cv_bridge. A gesture-control workflow translates hand gestures into forward, reverse and stop commands. An ESP32-based motor and LED prototype was used for the demonstration.</p></div><div class="panel"><h2>Engineering work &amp; contribution</h2><ul><li>Implemented a webcam image publisher and ROS 2 communication workflow.</li><li>Mapped one finger to forward motion, two fingers to reverse motion, and a closed fist to stop.</li><li>Tested the ESP32 motor and LED demonstration.</li></ul></div><div class="panel"><h2>System architecture / workflow</h2><div class="flow-large"><span>Webcam</span><i aria-hidden="true">→</i><span>ROS 2 image topic</span><i aria-hidden="true">→</i><span>Gesture logic</span><i aria-hidden="true">→</i><span>ESP32 / motor</span></div><div class="caption">Simplified conceptual workflow.</div></div><div class="panel"><h2>Results &amp; current status</h2><p>The academic prototype was reported working. The demonstration used a motor and LEDs rather than a complete mobile robot.</p><div class="meta">Academic project</div></div><div class="panel"><h2>Project gallery</h2><div class="gallery"><figure><div class="placeholder" data-alt="Webcam output" data-optional-image="assets/gesture-1.jpg">Project image to be added</div><figcaption>Webcam output</figcaption></figure><figure><div class="placeholder" data-alt="ROS 2 terminal" data-optional-image="assets/gesture-2.jpg">Project image to be added</div><figcaption>ROS 2 terminal</figcaption></figure><figure><div class="placeholder" data-alt="ESP32 demonstration" data-optional-image="assets/gesture-3.jpg">Project image to be added</div><figcaption>ESP32 demonstration</figcaption></figure></div><p class="caption">Original project evidence can be added here.</p></div></section><section data-nav="portfolio" data-page="lidar" data-title="3D LiDAR Object Detection" hidden=""><a class="back" href="#portfolio">← Back to portfolio</a><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>3D LiDAR Object Detection</h1><p>Gazebo simulation and RViz visualization</p></header><div class="meta">Demonstrated · Academic project · 2026</div><div class="tags"><span class="tag">ROS 2 Humble</span><span class="tag">Gazebo Classic</span><span class="tag">RViz</span><span class="tag">PCL</span><span class="tag">Velodyne</span></div><div class="panel"><h2>Project overview</h2><p>The simulation integrates a mobile robot, a Velodyne LiDAR model and an obstacle-filled Gazebo world. ROS 2 packages support the simulated sensor data pipeline and RViz visualization.</p></div><div class="panel"><h2>Engineering work &amp; contribution</h2><ul><li>Configured the ROS 2 workspace and resolved PCL-related build dependencies.</li><li>Launched a Gazebo obstacle environment and operated the robot using keyboard teleoperation.</li><li>Visualized LiDAR point clouds in RViz and investigated sensor positioning.</li></ul></div><div class="panel"><h2>System architecture / workflow</h2><div class="flow-large"><span>Gazebo world</span><i aria-hidden="true">→</i><span>3D LiDAR</span><i aria-hidden="true">→</i><span>Point cloud / PCL</span><i aria-hidden="true">→</i><span>RViz</span></div><div class="caption">Simplified conceptual workflow.</div></div><div class="panel"><h2>Results &amp; current status</h2><p>The RViz screenshots show raw and processed point clouds and green 3D bounding-box markers around detected objects. Detection accuracy was not independently benchmarked.</p><div class="meta">Academic project</div></div><div class="panel"><h2>Project gallery</h2><div class="gallery evidence-gallery"><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Object detection: green 3D bounding boxes in RViz" href="assets/lidar-1.webp" rel="noopener" target="_blank"><img alt="Object detection: green 3D bounding boxes in RViz" decoding="async" loading="lazy" src="assets/lidar-1.webp"/></a></div><figcaption>Object detection: green 3D bounding boxes in RViz</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Input point cloud — /input_pcl" href="assets/lidar-2.webp" rel="noopener" target="_blank"><img alt="Input point cloud — /input_pcl" decoding="async" loading="lazy" src="assets/lidar-2.webp"/></a></div><figcaption>Input point cloud — /input_pcl</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Filtered LiDAR point cloud" href="assets/lidar-3.webp" rel="noopener" target="_blank"><img alt="Filtered LiDAR point cloud" decoding="async" loading="lazy" src="assets/lidar-3.webp"/></a></div><figcaption>Filtered LiDAR point cloud</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Ground-removed point cloud — obstacle returns" href="assets/lidar-4.webp" rel="noopener" target="_blank"><img alt="Ground-removed point cloud — obstacle returns" decoding="async" loading="lazy" src="assets/lidar-4.webp"/></a></div><figcaption>Ground-removed point cloud — obstacle returns</figcaption></figure></div></div></section><section data-nav="portfolio" data-page="opencv" data-title="Real-Time Computer Vision Filters" hidden=""><a class="back" href="#portfolio">← Back to portfolio</a><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Real-Time Computer Vision Filters</h1><p>Image processing with a live webcam</p></header><div class="meta">Academic project · 2026</div><div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">NumPy</span><span class="tag">Haar cascades</span></div><div class="panel"><h2>Project overview</h2><p>The application uses OpenCV to read camera frames and switch between grayscale, Gaussian blur, edge detection, face detection and decorative filters. It includes a workflow to save processed images.</p></div><div class="panel"><h2>Engineering work &amp; contribution</h2><ul><li>Implemented image-processing modes and real-time frame handling.</li><li>Used a Haar cascade for face detection and drew overlays relative to detected face geometry.</li><li>Added mode switching and local image output.</li></ul></div><div class="panel"><h2>System architecture / workflow</h2><div class="flow-large"><span>Camera</span><i aria-hidden="true">→</i><span>OpenCV filters</span><i aria-hidden="true">→</i><span>Face detection</span><i aria-hidden="true">→</i><span>Display / save</span></div><div class="caption">Simplified conceptual workflow.</div></div><div class="panel"><h2>Results &amp; current status</h2><p>The supplied screenshots demonstrate face detection, Gaussian blur, Canny edge detection and grayscale conversion. The original Assignment 4 script implements nine selectable modes, including four decorative face overlays.</p><div class="meta">Academic project</div></div><div class="panel"><h2>Project gallery</h2><div class="gallery evidence-gallery"><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Face detection — Haar cascade bounding box" href="assets/opencv-1.webp" rel="noopener" target="_blank"><img alt="Face detection — Haar cascade bounding box" decoding="async" loading="lazy" src="assets/opencv-1.webp"/></a></div><figcaption>Face detection — Haar cascade bounding box</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Gaussian blur" href="assets/opencv-2.webp" rel="noopener" target="_blank"><img alt="Gaussian blur" decoding="async" loading="lazy" src="assets/opencv-2.webp"/></a></div><figcaption>Gaussian blur</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Canny edge detection" href="assets/opencv-3.webp" rel="noopener" target="_blank"><img alt="Canny edge detection" decoding="async" loading="lazy" src="assets/opencv-3.webp"/></a></div><figcaption>Canny edge detection</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Grayscale conversion" href="assets/opencv-4.webp" rel="noopener" target="_blank"><img alt="Grayscale conversion" decoding="async" loading="lazy" src="assets/opencv-4.webp"/></a></div><figcaption>Grayscale conversion</figcaption></figure></div></div><div class="panel"><h2>Source code — Assignment 4</h2><p>The original Python script uses OpenCV, NumPy, and a Haar cascade. It captures webcam frames through the Windows DirectShow backend, supports mode switching, and saves processed images to the results directory.</p><div class="actions"><a class="btn" download="ass4.py" href="materials/opencv/ass4.py">Download Python source (.py) ↓</a></div><details><summary>View complete source code</summary><pre class="source-code"><code>
+import cv2
+import numpy as np
+from pathlib import Path
+
+# Camera settings
+cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
+
+if not cap.isOpened():
+    raise RuntimeError("Camera not found!")
+
+# Face detection
+face_cascade = cv2.CascadeClassifier(
+    cv2.data.haarcascades +
+    "haarcascade_frontalface_default.xml"
+)
+
+if face_cascade.empty():
+    cap.release()
+    raise RuntimeError("Face detector not loaded!")
+
+# Folder for saved images
+save_dir = Path("results")
+save_dir.mkdir(exist_ok=True)
+
+mode = 1
+
+names = {
+    1: "Original Image",
+    2: "Grayscale",
+    3: "Gaussian Blur",
+    4: "Edge Detection",
+    5: "Face Detection",
+    6: "Mustache Filter",
+    7: "Heart Filter",
+    8: "Sunglasses Filter",
+    9: "Cat Filter"
+}
+
+WINDOW = "Assignment 4 - Image Processing"
+
+
+# -----------------------------
+# AR FILTER FUNCTIONS
+# -----------------------------
+
+def draw_heart(img, cx, cy, size):
+    s = max(5, size)
+    color = (180, 80, 255)
+
+    cv2.circle(
+        img, (cx - s // 2, cy),
+        s // 2, color, -1
+    )
+
+    cv2.circle(
+        img, (cx + s // 2, cy),
+        s // 2, color, -1
+    )
+
+    pts = np.array([
+        [cx - s, cy],
+        [cx + s, cy],
+        [cx, cy + int(s * 1.4)]
+    ], dtype=np.int32)
+
+    cv2.fillPoly(img, [pts], color)
+
+
+def draw_mustache(img, x, y, w, h):
+    cx = x + w // 2
+    cy = y + int(h * 0.70)
+    s = max(8, w // 5)
+
+    left = np.array([
+        [cx, cy],
+        [cx - s, cy - s // 3],
+        [cx - 2 * s, cy],
+        [cx - s, cy + s // 2],
+        [cx, cy]
+    ], dtype=np.int32)
+
+    right = np.array([
+        [cx, cy],
+        [cx + s, cy - s // 3],
+        [cx + 2 * s, cy],
+        [cx + s, cy + s // 2],
+        [cx, cy]
+    ], dtype=np.int32)
+
+    cv2.fillPoly(img, [left, right], (20, 20, 20))
+
+
+def draw_sunglasses(img, x, y, w, h):
+    cy = y + int(h * 0.38)
+
+    lens_w = int(w * 0.38)
+    lens_h = int(h * 0.22)
+    gap = int(w * 0.04)
+
+    center_x = x + w // 2
+
+    left_x = center_x - gap // 2 - lens_w
+    right_x = center_x + gap // 2
+
+    for lx in [left_x, right_x]:
+        cv2.rectangle(
+            img,
+            (lx, cy - lens_h // 2),
+            (lx + lens_w, cy + lens_h // 2),
+            (10, 10, 10),
+            -1
+        )
+
+        cv2.rectangle(
+            img,
+            (lx, cy - lens_h // 2),
+            (lx + lens_w, cy + lens_h // 2),
+            (45, 45, 45),
+            max(2, w // 45)
+        )
+
+        cv2.line(
+            img,
+            (lx + lens_w // 6, cy - lens_h // 3),
+            (lx + lens_w // 3, cy - lens_h // 3),
+            (120, 120, 120),
+            max(1, w // 100)
+        )
+
+    cv2.line(
+        img,
+        (left_x + lens_w, cy),
+        (right_x, cy),
+        (20, 20, 20),
+        max(3, w // 30)
+    )
+
+    cv2.line(
+        img,
+        (left_x, cy),
+        (x, cy - int(h * 0.03)),
+        (20, 20, 20),
+        max(2, w // 40)
+    )
+
+    cv2.line(
+        img,
+        (right_x + lens_w, cy),
+        (x + w, cy - int(h * 0.03)),
+        (20, 20, 20),
+        max(2, w // 40)
+    )
+
+
+def draw_cat(img, x, y, w, h):
+    color = (170, 100, 255)
+
+    # Cat ears
+    for side in [0, 1]:
+        cx = x + int(
+            w * (0.20 if side == 0 else 0.80)
+        )
+
+        top = y - int(h * 0.28)
+
+        pts = np.array([
+            [cx - int(w * 0.17), y + int(h * 0.08)],
+            [cx, top],
+            [cx + int(w * 0.17), y + int(h * 0.08)]
+        ], dtype=np.int32)
+
+        cv2.fillPoly(img, [pts], color)
+
+    # Cat nose
+    nx = x + w // 2
+    ny = y + int(h * 0.67)
+
+    nose = np.array([
+        [nx - 9, ny],
+        [nx + 9, ny],
+        [nx, ny + 10]
+    ], dtype=np.int32)
+
+    cv2.fillPoly(img, [nose], color)
+
+    # Whiskers
+    for direction in [-1, 1]:
+        start_x = nx + direction * int(w * 0.12)
+
+        for offset in [-12, 0, 12]:
+            cv2.line(
+                img,
+                (start_x, ny + 15),
+                (
+                    nx + direction * int(w * 0.45),
+                    ny + 15 + offset
+                ),
+                (245, 245, 245),
+                2
+            )
+
+
+# -----------------------------
+# WINDOW AND CONTROLS
+# -----------------------------
+
+cv2.namedWindow(WINDOW, cv2.WINDOW_NORMAL)
+
+
+def on_mode_change(value):
+    global mode
+    mode = max(1, min(9, value))
+
+
+cv2.createTrackbar(
+    "Mode",
+    WINDOW,
+    mode,
+    9,
+    on_mode_change
+)
+
+print("=== IMAGE PROCESSING &amp; AR FILTERS ===")
+
+for number, name in names.items():
+    print(f"{number} - {name}")
+
+print("S - Save Image")
+print("Q or ESC - Quit")
+print("LEFT / RIGHT - Change Mode")
+print("You can also use the Mode slider.")
+
+
+# -----------------------------
+# MAIN LOOP
+# -----------------------------
+
+try:
+    while True:
+        ret, frame = cap.read()
+
+        if not ret:
+            print("Failed to capture frame")
+            break
+
+        # Mirror camera image
+        frame = cv2.flip(frame, 1)
+
+        gray = cv2.cvtColor(
+            frame,
+            cv2.COLOR_BGR2GRAY
+        )
+
+        result = frame.copy()
+
+        # Image processing
+        if mode == 2:
+            result = cv2.cvtColor(
+                gray,
+                cv2.COLOR_GRAY2BGR
+            )
+
+        elif mode == 3:
+            result = cv2.GaussianBlur(
+                frame,
+                (15, 15),
+                0
+            )
+
+        elif mode == 4:
+            edges = cv2.Canny(
+                gray,
+                100,
+                200
+            )
+
+            result = cv2.cvtColor(
+                edges,
+                cv2.COLOR_GRAY2BGR
+            )
+
+        elif mode &gt;= 5:
+            faces = face_cascade.detectMultiScale(
+                gray,
+                scaleFactor=1.1,
+                minNeighbors=5,
+                minSize=(50, 50)
+            )
+
+            for (x, y, w, h) in faces:
+
+                if mode == 5:
+                    cv2.rectangle(
+                        result,
+                        (x, y),
+                        (x + w, y + h),
+                        (0, 255, 0),
+                        2
+                    )
+
+                elif mode == 6:
+                    draw_mustache(
+                        result, x, y, w, h
+                    )
+
+                elif mode == 7:
+                    draw_heart(
+                        result,
+                        x + w // 2,
+                        y - int(h * 0.25),
+                        max(8, w // 6)
+                    )
+
+                elif mode == 8:
+                    draw_sunglasses(
+                        result, x, y, w, h
+                    )
+
+                elif mode == 9:
+                    draw_cat(
+                        result, x, y, w, h
+                    )
+
+        # Save clean image without title
+        clean_result = result.copy()
+
+        # Display mode name
+        cv2.putText(
+            result,
+            names[mode],
+            (20, 40),
+            cv2.FONT_HERSHEY_SIMPLEX,
+            0.8,
+            (0, 255, 0),
+            2
+        )
+
+        cv2.imshow(WINDOW, result)
+
+        # Read keyboard input
+        key = cv2.waitKeyEx(30)
+
+        if key != -1:
+            print("Pressed key:", key)
+
+        # Number keys
+        if ord('1') &lt;= key &lt;= ord('9'):
+            mode = key - ord('0')
+            cv2.setTrackbarPos(
+                "Mode", WINDOW, mode
+            )
+
+        # Numpad numbers on Windows
+        elif 0x60 + 1 &lt;= key &lt;= 0x60 + 9:
+            mode = key - 0x60
+            cv2.setTrackbarPos(
+                "Mode", WINDOW, mode
+            )
+
+        # Right arrow
+        elif key in [2555904, 83]:
+            mode = min(9, mode + 1)
+            cv2.setTrackbarPos(
+                "Mode", WINDOW, mode
+            )
+
+        # Left arrow
+        elif key in [2424832, 81]:
+            mode = max(1, mode - 1)
+            cv2.setTrackbarPos(
+                "Mode", WINDOW, mode
+            )
+
+        # Save image
+        elif key in [ord('s'), ord('S')]:
+            filename = (
+                save_dir /
+                f"result_mode_{mode}.png"
+            )
+
+            if cv2.imwrite(
+                str(filename),
+                clean_result
+            ):
+                print("Saved:", filename)
+            else:
+                print("Could not save image")
+
+        # Quit
+        elif key in [ord('q'), ord('Q'), 27]:
+            break
+
+        # Stop if window was closed
+        if cv2.getWindowProperty(
+            WINDOW,
+            cv2.WND_PROP_VISIBLE
+        ) &lt; 1:
+            break
+
+finally:
+    cap.release()
+    cv2.destroyAllWindows()
+</code></pre></details></div></section><section data-nav="portfolio" data-page="control" data-title="Control System Analysis in MATLAB" hidden=""><a class="back" href="#portfolio">← Back to portfolio</a><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Control System Analysis in MATLAB</h1><p>System dynamics and controller design</p></header><div class="meta">Academic coursework · 2026</div><div class="tags"><span class="tag">MATLAB</span><span class="tag">Control System Toolbox</span><span class="tag">Root locus</span><span class="tag">PID</span></div><div class="panel"><h2>Project overview</h2><p>Coursework covers transfer functions, transient response, steady-state error, stability, root-locus analysis, and lead, lag and PID compensation.</p></div><div class="panel"><h2>Engineering work &amp; contribution</h2><ul><li>Worked with mathematical models and response characteristics.</li><li>Reproduced textbook MATLAB examples and investigated stability and root locus.</li><li>Studied lead and lag compensation and PID tuning.</li></ul></div><div class="panel"><h2>System architecture / workflow</h2><div class="flow-large"><span>Plant model</span><i aria-hidden="true">→</i><span>Controller</span><i aria-hidden="true">→</i><span>Simulation</span><i aria-hidden="true">→</i><span>Response analysis</span></div><div class="caption">Simplified conceptual workflow.</div></div><div class="panel"><h2>Results &amp; current status</h2><p>MATLAB coursework covered model approximation, transient-response analysis, controller comparisons, root locus and frequency response. The plots below are extracted from Assignments 1 and 2, not physical system measurements.</p><div class="meta">Academic coursework</div><p>For the Q6 example at K = 20, the reported gain margin is 10.88 dB and phase margin is 35.79°. In Q3, the comparison illustrates the effect of P, PI, PD and PID control on the step response.</p></div><div class="panel"><h2>Project gallery</h2><div class="gallery evidence-gallery"><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Assignment 2 · Q3 — comparison of P, PI, PD and PID step responses" href="assets/control-1.png" rel="noopener" target="_blank"><img alt="Assignment 2 · Q3 — comparison of P, PI, PD and PID step responses" decoding="async" loading="lazy" src="assets/control-1.png"/></a></div><figcaption>Assignment 2 · Q3 — comparison of P, PI, PD and PID step responses</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Assignment 1 · Example 3.3.5 — original robot-head model and second-order approximation" href="assets/control-2.png" rel="noopener" target="_blank"><img alt="Assignment 1 · Example 3.3.5 — original robot-head model and second-order approximation" decoding="async" loading="lazy" src="assets/control-2.png"/></a></div><figcaption>Assignment 1 · Example 3.3.5 — original robot-head model and second-order approximation</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Assignment 2 · Q4 — root locus with damping and natural-frequency grid" href="assets/control-3.png" rel="noopener" target="_blank"><img alt="Assignment 2 · Q4 — root locus with damping and natural-frequency grid" decoding="async" loading="lazy" src="assets/control-3.png"/></a></div><figcaption>Assignment 2 · Q4 — root locus with damping and natural-frequency grid</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Assignment 2 · Q6 — Bode diagram and stability margins" href="assets/control-4.png" rel="noopener" target="_blank"><img alt="Assignment 2 · Q6 — Bode diagram and stability margins" decoding="async" loading="lazy" src="assets/control-4.png"/></a></div><figcaption>Assignment 2 · Q6 — Bode diagram and stability margins</figcaption></figure></div></div></section><section data-nav="portfolio" data-page="ml" data-title="Student Performance Prediction" hidden=""><a class="back" href="#portfolio">← Back to portfolio</a>
+<header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Student Performance Prediction</h1><p>Introduction to Machine Learning · Team 57 · Modelling Lead</p></header>
+<div class="meta">Fall 2026 · Team project · In development (Weeks 1–3)</div><div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">NumPy</span><span class="tag">scikit-learn</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Jupyter</span></div>
+<div class="stats"><div class="stat"><b>649</b><span>Student records</span></div><div class="stat"><b>0.862</b><span>Best test R²</span></div><div class="stat"><b>1.162</b><span>Best test RMSE</span></div></div>
+<div class="panel"><h2>Project overview</h2><p>Predict the final Portuguese-language course grade (G3, 0–20) using supervised regression on the UCI Student Performance dataset (649 records, 33 original variables). The hypothesis is that earlier grades G1 and G2 are more predictive than study time and absences.</p><p><strong>Team:</strong> Nurkassymova Akbota — EDA Lead; Kulseitov Yerassyl — Modelling Lead; Ayaganov Nursultan — Report &amp; Presentation Lead.</p><p><a href="https://archive.ics.uci.edu/dataset/320/student+performance" rel="noopener" target="_blank">UCI dataset source ↗</a></p></div>
+<div class="panel"><h2>Week 1 — Project proposal</h2><p>Defined a regression problem with G3 as the target, selected the dataset and formulated the hypothesis. Planned Linear Regression as the baseline and compared academic, behavioural and categorical predictors.</p><a download="group57_Week1_Proposal.pdf" href="materials/iml/group57_Week1_Proposal.pdf">Download Week 1 proposal (PDF) ↓</a></div>
+<div class="panel"><h2>Week 2 — Exploratory Data Analysis &amp; Preprocessing</h2><p>No missing values or duplicate records were found. G2 and G1 show the strongest correlations with G3 (0.919 and 0.826); study time and absences show weaker relationships (0.250 and −0.091). Nine input features were selected, including the engineered grade trend (G2 − G1).</p><p>Numerical features: median imputation and StandardScaler. Categorical features (school, sex, address): most-frequent imputation and One-Hot Encoding. The 80/20 split uses random_state=42 (519 training, 130 test observations); preprocessing is fitted on training data only.</p><figure class="ml-figure"><a href="assets/ml-heatmap.png" target="_blank"><img alt="Original Week 2 correlation heatmap" src="assets/ml-heatmap.png"/></a><figcaption>Correlation heatmap · Week 2 report, page 11</figcaption></figure><a download="Team_57_Week2_EDA_Preprocessing.pdf" href="materials/iml/Team_57_Week2_EDA_Preprocessing.pdf">Download Week 2 EDA &amp; Preprocessing (PDF) ↓</a></div>
+<div class="panel"><h2>Week 3 — Modelling &amp; Evaluation</h2><p>Three regression pipelines were trained and evaluated: Linear Regression, KNN (k=5) and Decision Tree (maximum depth=4). Five-fold cross-validation used training data only. The model settings are fixed and have not yet been tuned.</p><div class="ml-table-wrap"><table class="ml-table"><thead><tr><th>Model</th><th>Test RMSE</th><th>Test MAE</th><th>Test R²</th><th>CV RMSE mean ± SD</th></tr></thead><tbody><tr><th>Linear Regression</th><td>1.162</td><td>0.746</td><td>0.862</td><td>1.269 ± 0.273</td></tr><tr><th>KNN</th><td>1.453</td><td>0.983</td><td>0.784</td><td>1.530 ± 0.308</td></tr><tr><th>Decision Tree</th><td>1.400</td><td>0.787</td><td>0.799</td><td>1.489 ± 0.214</td></tr></tbody></table></div><p><strong>Finding:</strong> Linear Regression achieved the best test and cross-validation metrics among these three models. The differences between KNN and the Decision Tree are not conclusive given the cross-validation variability.</p><div class="ml-plots"><figure class="ml-figure"><a href="assets/model-comparison.png" target="_blank"><img alt="Original model RMSE comparison plot" src="assets/model-comparison.png"/></a><figcaption>Model comparison · Week 3 notebook output</figcaption></figure><figure class="ml-figure"><a href="assets/actual-vs-predicted.png" target="_blank"><img alt="Actual versus predicted final grades" src="assets/actual-vs-predicted.png"/></a><figcaption>Actual vs. predicted grades · Week 3 notebook output</figcaption></figure></div><p><strong>Error analysis:</strong> The largest model disagreement occurs for dataset row 518 (actual grade 8; Linear Regression 5.55, KNN 8.2, Decision Tree 0). Rare zero grades and a low G2 may explain the tree's large error; the record does not establish the reason for the zero grades.</p><div class="actions"><a class="btn" href="materials/iml/Team_57_Week3_Modelling.html" rel="noopener" target="_blank">View notebook (HTML) ↗</a><a class="btn secondary" download="Team_57_Week3_Modelling.ipynb" href="materials/iml/Team_57_Week3_Modelling.ipynb">Download Jupyter Notebook ↓</a><a class="btn secondary" download="student-por.csv" href="materials/iml/student-por.csv">Download dataset ↓</a></div></div>
+<div class="panel"><h2>My contribution — Modelling Lead</h2><ul><li>Week 1: defined the regression task, target G3 and the baseline model comparison plan; contributed to the hypothesis.</li><li>Week 2: built the ColumnTransformer preprocessing pipeline, implemented the deterministic 80/20 split, and checked for leakage.</li><li>Week 3: trained and evaluated the three model pipelines, ran five-fold cross-validation, produced model comparison tables, disagreement analysis and plots.</li></ul><p><strong>Week 4 plan:</strong> tune k and tree depth using cross-validation, test models without G1/G2, and prepare the methodology and error analysis for the final report.</p><p class="caption">Contribution summarized from the signed Week 3 form. Student identifiers and the signed form are omitted from the public portfolio. Source notebook code and outputs are retained.</p></div></section><section data-nav="portfolio" data-page="cam" data-title="Computer-Aided Manufacturing (CAM)" hidden=""><a class="back" href="#portfolio">← Back to portfolio</a><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Computer-Aided Manufacturing (CAM)</h1><p>Manufacturing process planning and toolpath generation</p></header><div class="meta">Academic project</div><div class="tags"><span class="tag">Autodesk Fusion 360 Manufacture</span></div><div class="panel"><h2>Project overview</h2><p>This academic project explores the Manufacture workspace in Autodesk Fusion 360, including machining setups, toolpath generation and process planning for a modeled part.</p></div><div class="panel"><h2>Manufacturing workflow</h2><ul><li>Prepare the model and manufacturing setup, including stock and work coordinate system.</li><li>Define facing, 2D adaptive clearing, drilling and 2D offset operations.</li><li>Generate and inspect toolpaths and prepare an NC program.</li><li>Explore additive manufacturing setup with PETG and a Bambu Lab X1C profile.</li></ul></div><div class="panel"><h2>Gallery</h2><div class="gallery cam-gallery"><figure><div class="placeholder has-image"><a aria-label="Open full-size CAM screenshot" href="assets/cam-1.jpg" rel="noopener" target="_blank"><img alt="Fusion 360 Manufacture setup and machining toolpaths" loading="lazy" src="assets/cam-1.jpg"/></a></div><figcaption>Manufacturing setup and toolpaths in Fusion 360</figcaption></figure></div></div><div class="panel"><h2>Results &amp; current status</h2><p>The supplied screenshot documents generated CAM operations and displays an estimated machining time of 00:05:45 for Setup3. This is a software estimate, not a verified physical machining result.</p><p class="caption">Reference image supplied for this portfolio. Physical machining and individual responsibilities have not been independently confirmed.</p></div></section><section data-nav="portfolio" data-page="mopping" data-title="Autonomous Floor-Mopping Robot" hidden=""><a class="back" href="#portfolio">← Back to portfolio</a><header class="page-title"><div class="eyebrow">Engineering portfolio / Yerassyl Kulseitov</div><h1>Autonomous Floor-Mopping Robot</h1><p>Low-cost embedded robotic platform for autonomous floor cleaning</p></header><div class="meta">Team project · GALM</div><div class="tags"><span class="tag">ESP32</span><span class="tag">C++</span><span class="tag">Ultrasonic sensing</span><span class="tag">Motor drivers</span><span class="tag">Servo motor</span><span class="tag">Autodesk Fusion 360</span></div>
+<div class="panel"><h2>Project overview</h2><p>A compact, low-cost robot that navigates and cleans floor surfaces using an ESP32 controller.</p><h3>Problem</h3><p>Floor cleaning is time-consuming.</p><h3>Our goal</h3><p>Build a simple autonomous mopping platform that reduces manual work and demonstrates embedded control, motor drivers, and basic navigation.</p></div><div class="panel"><h2>Prototype gallery</h2><div class="gallery"><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Front view of the floor-mopping robot prototype" href="assets/mopping-1.jpg" rel="noopener" target="_blank"><img alt="Front view of the floor-mopping robot prototype" decoding="async" loading="lazy" src="assets/mopping-1.jpg"/></a></div><figcaption>Front view of the floor-mopping robot prototype</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Side view showing the chassis, water reservoir and electronics" href="assets/mopping-2.jpg" rel="noopener" target="_blank"><img alt="Side view showing the chassis, water reservoir and electronics" decoding="async" loading="lazy" src="assets/mopping-2.jpg"/></a></div><figcaption>Side view showing the chassis, water reservoir and electronics</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Front three-quarter view of the assembled prototype" href="assets/mopping-3.jpg" rel="noopener" target="_blank"><img alt="Front three-quarter view of the assembled prototype" decoding="async" loading="lazy" src="assets/mopping-3.jpg"/></a></div><figcaption>Front three-quarter view of the assembled prototype</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Project team with the prototype outdoors" href="assets/mopping-4.jpg" rel="noopener" target="_blank"><img alt="Project team with the prototype outdoors" decoding="async" loading="lazy" src="assets/mopping-4.jpg"/></a></div><figcaption>Project team with the prototype outdoors</figcaption></figure><figure><div class="placeholder has-image"><a aria-label="Open full-size image: Indoor view of the assembled robot and wiring" href="assets/mopping-5.jpg" rel="noopener" target="_blank"><img alt="Indoor view of the assembled robot and wiring" decoding="async" loading="lazy" src="assets/mopping-5.jpg"/></a></div><figcaption>Indoor view of the assembled robot and wiring</figcaption></figure></div></div>
+<div class="panel"><h2>System architecture</h2><div class="flow-large"><span>Ultrasonic sensor</span><i aria-hidden="true">→</i><span>ESP32 / C++</span><i aria-hidden="true">→</i><span>Motor drivers</span><i aria-hidden="true">→</i><span>Mobile platform</span></div><p class="caption">Simplified control architecture based on the published firmware.</p><ul><li>Ultrasonic time-of-flight measurements provide front distance feedback.</li><li>ESP32 controls motor direction and PWM outputs.</li><li>A servo is configured to keep the distance sensor facing forward.</li><li>Fusion 360 is used for the shared mechanical design.</li></ul></div>
+<div class="panel"><h2>Navigation algorithm</h2><p>The firmware implements alternating row traversal, intended to cover the floor in a serpentine pattern.</p><ol><li>Measure the front distance, averaging three samples when valid.</li><li>Continue forward while the distance exceeds 12 cm and row time remains below 2.2 seconds.</li><li>At the end of a row, stop and briefly reverse.</li><li>Perform two timed turns in the same direction, with a short forward shift between them.</li><li>Alternate the turning direction for the next row.</li></ol><p class="caption">The published code uses 800 ms for each nominal 90° turn and 300 ms for the shift. These are firmware settings, not measured turning accuracy or coverage performance.</p><p><a href="https://github.com/yerassyl667/robotics_project_1/blob/main/main.cpp" rel="noopener noreferrer" target="_blank">View source code on GitHub ↗</a></p></div>
+<div class="panel"><h2>Project resources</h2><p><a href="https://github.com/yerassyl667/robotics_project_1" rel="noopener noreferrer" target="_blank"><strong>GitHub repository ↗</strong></a><br/><span class="meta">Project files and documentation</span></p><p><a href="https://github.com/yerassyl667/robotics_project_1/blob/main/main.cpp" rel="noopener noreferrer" target="_blank"><strong>Firmware · main.cpp ↗</strong></a><br/><span class="meta">ESP32 control code</span></p><p><a href="https://github.com/yerassyl667/robotics_project_1/blob/main/Robot_Mopping_Floor_Technical_Report1.docx" rel="noopener noreferrer" target="_blank"><strong>Technical report ↗</strong></a><br/><span class="meta">Original DOCX hosted on GitHub</span></p><p><a href="https://github.com/yerassyl667/robotics_project_1/blob/main/3D%20model" rel="noopener noreferrer" target="_blank"><strong>3D model file ↗</strong></a><br/><span class="meta">CAD resource in the repository</span></p><p><a href="https://a360.co/3PlvhAg" rel="noopener noreferrer" target="_blank"><strong>Fusion 360 model ↗</strong></a><br/><span class="meta">Autodesk shared model</span></p><p><a href="https://youtu.be/Qta1GIVOLvs?si=dgliV53XOcmku1b1" rel="noopener noreferrer" target="_blank"><strong>Video demonstration ↗</strong></a><br/><span class="meta">YouTube project video</span></p><p><a href="https://www.canva.com/design/DAHJo5FtZh0/YLvQMflXqALitbeLjgq1vQ/edit" rel="noopener noreferrer" target="_blank"><strong>Project presentation ↗</strong></a><br/><span class="meta">Canva presentation</span></p><p><a href="https://github.com/yerassyl667/robotics_project_1/blob/main/GALM%20team.md" rel="noopener noreferrer" target="_blank"><strong>Team documentation ↗</strong></a><br/><span class="meta">GALM team file</span></p></div>
+<div class="panel"><h2>Results &amp; documentation</h2><p>The project repository contains firmware, a technical report, a CAD resource and a video reference. The model, video and presentation are available through the links above. Physical cleaning efficiency, coverage accuracy and individual responsibilities are not quantified here.</p></div></section></main></div><footer class="foot">© 2026 Yerassyl Kulseitov · Engineering portfolio</footer><script>
+const pages=[...document.querySelectorAll('[data-page]')];const links=[...document.querySelectorAll('.nav a')];
+function route(){const id=location.hash.slice(1)||'home';const page=pages.find(p=>p.dataset.page===id)||pages[0];pages.forEach(p=>p.hidden=p!==page);const nav=page.dataset.nav||page.dataset.page;links.forEach(a=>{if(a.hash==='#'+nav)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.title=page.dataset.title+' | Yerassyl Kulseitov';window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);route();
+const filters=[...document.querySelectorAll('.filter')];filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(f=>f.setAttribute('aria-pressed',String(f===b)));document.querySelectorAll('[data-category]').forEach(g=>g.hidden=b.dataset.filter!=='all'&&g.dataset.category!==b.dataset.filter)}));
+document.querySelectorAll('[data-optional-image]').forEach(el=>{const img=new Image();img.onload=()=>{img.alt=el.dataset.alt||'';el.appendChild(img);el.classList.add('has-image');if(el.classList.contains('placeholder')||el.classList.contains('avatar')){[...el.childNodes].filter(n=>n!==img).forEach(n=>n.remove())}};img.src=el.dataset.optionalImage});
+</script></body></html>
